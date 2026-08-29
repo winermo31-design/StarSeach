@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Search Engine</title>
+    <!-- Google Fonts & Material Icons -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-links">
+            <a href="#">Images</a>
+            <a href="#">Videos</a>
+            <button class="sign-in-btn">Sign In</button>
+        </div>
+    </header>
+
+    <!-- Main Search Area -->
+    <main class="search-container">
+        <!-- Logo -->
+        <div class="logo">
+            <span class="blue">S</span><span class="red">e</span><span class="yellow">a</span><span class="blue">r</span><span class="green">c</span><span class="red">h</span>
+        </div>
+
+        <!-- Search Form -->
+        <form class="search-form" action="/search" method="GET">
+            <div class="search-box">
+                <span class="material-symbols-outlined search-icon">search</span>
+                <input type="text" name="q" placeholder="Search the web..." autocomplete="off" required>
+                <span class="material-symbols-outlined mic-icon">mic</span>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button type="submit" class="btn">Web Search</button>
+                <button type="button" class="btn">I'm Feeling Lucky</button>
+            </div>
+        </form>
+    </main>
+
+    <!-- Bottom Footer -->
+    <footer class="footer">
+        <div class="footer-row">
+            <span>Our Planet</span>
+        </div>
+        <hr>
+        <div class="footer-row footer-links">
+            <div class="footer-left">
+                <a href="#">About</a>
+                <a href="#">Advertising</a>
+                <a href="#">Business</a>
+            </div>
+            <div class="footer-right">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Settings</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
